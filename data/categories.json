@@ -2,7 +2,7 @@
  "*feature": {
   "display": "Featured",
   "slug": "feature",
-  "count": 1132,
+  "count": 1134,
   "section": "main"
  },
  "admissions": {
@@ -50,7 +50,7 @@
  "character": {
   "display": "Character",
   "slug": "character",
-  "count": 700,
+  "count": 701,
   "section": "main"
  },
  "creativity": {
@@ -110,13 +110,13 @@
  "humanities": {
   "display": "Humanities",
   "slug": "humanities",
-  "count": 1041,
+  "count": 1042,
   "section": "main"
  },
  "international": {
   "display": "International",
   "slug": "international",
-  "count": 38,
+  "count": 39,
   "section": "main"
  },
  "language": {
@@ -134,7 +134,7 @@
  "learning science": {
   "display": "Learning Science",
   "slug": "learning-science",
-  "count": 709,
+  "count": 710,
   "section": "main"
  },
  "mindfulness": {
@@ -206,13 +206,13 @@
  "tech/ai: *feature": {
   "display": "Tech/AI: Featured",
   "slug": "tech-ai-feature",
-  "count": 242,
+  "count": 244,
   "section": "ai"
  },
  "tech/ai: education": {
   "display": "Tech/AI: Education",
   "slug": "tech-ai-education",
-  "count": 658,
+  "count": 660,
   "section": "ai"
  },
  "tech/ai: ethics and risk": {
@@ -236,19 +236,19 @@
  "tech/ai: social": {
   "display": "Tech/AI: Social",
   "slug": "tech-ai-social",
-  "count": 72,
+  "count": 73,
   "section": "ai"
  },
  "tech/ai: uses and applications": {
   "display": "Tech/AI: Uses and Applications",
   "slug": "tech-ai-uses-and-applications",
-  "count": 282,
+  "count": 283,
   "section": "ai"
  },
  "tech/ai: z-other": {
   "display": "Tech/AI: Other",
   "slug": "tech-ai-z-other",
-  "count": 53,
+  "count": 54,
   "section": "ai"
  },
  "visual design": {

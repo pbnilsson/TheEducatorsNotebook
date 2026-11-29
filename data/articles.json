@@ -212544,5 +212544,160 @@
    "tech/AI: uses and applications"
   ],
   "quote": ""
+ },
+ {
+  "issue": "2026-11-29",
+  "headline": "“Why Writing By Hand Matters More Than We Realize”",
+  "link": "https://www.afterbabel.com/p/handwriting-vs-screens-schools",
+  "publication": "After Babel",
+  "pub_date": "2026-11-23",
+  "category": "*feature",
+  "tags": [
+   "learning science"
+  ],
+  "quote": "“We should all be skilled typists and users of computers. But as a good rule of thumb, if you want to lock something into memory, you’re better off writing it down by hand.”"
+ },
+ {
+  "issue": "2026-11-29",
+  "headline": "Scripted Curriculum Is Here. Is It Good? Bad? Let’s Look Closer.",
+  "link": "https://fivetwelvethirteen.substack.com/p/scripted-curriculum-has-arrived",
+  "publication": "Five Twelve Thirteen",
+  "pub_date": "2026-11-24",
+  "category": "*feature",
+  "tags": [
+   "pedagogy"
+  ],
+  "quote": ""
+ },
+ {
+  "issue": "2026-11-29",
+  "headline": "Bill Cunningham’s New York, An Incredible Study In Consistency",
+  "link": "https://thisisness.substack.com/p/close-study-bill-cunningham",
+  "publication": "This Is Ness",
+  "pub_date": "2026-11-17",
+  "category": "character",
+  "tags": [
+   "character"
+  ],
+  "quote": ""
+ },
+ {
+  "issue": "2026-11-29",
+  "headline": "“Meet The Incoming Members Of Congress”",
+  "link": "https://www.nytimes.com/interactive/2026/11/24/us/politics/congress-new-members-democrats.html?unlocked_article_code=1.TFE.geb0.3-c-VKhWmzH2&smid=nytcore-ios-share",
+  "publication": "New York Times",
+  "pub_date": "2026-11-24",
+  "category": "humanities",
+  "tags": [
+   "humanities"
+  ],
+  "quote": ""
+ },
+ {
+  "issue": "2026-11-29",
+  "headline": "How (And Why) South Korean Schools Are Bringing Back Discussion",
+  "link": "https://www.kqed.org/mindshift/66782/read-think-debate-how-schools-are-trying-to-outsmart-ai-and-bring-back-learning",
+  "publication": "KQED",
+  "pub_date": "2026-11-20",
+  "category": "international",
+  "tags": [],
+  "quote": ""
+ },
+ {
+  "issue": "2026-11-29",
+  "headline": "Thanksgiving Is A Reminder Of Ebbinghaus’ Forgetting Curve",
+  "link": "https://www.learningscientists.org/blog/2026/11/26",
+  "publication": "Learning Scientists",
+  "pub_date": "2026-11-26",
+  "category": "learning science",
+  "tags": [
+   "learning science"
+  ],
+  "quote": ""
+ },
+ {
+  "issue": "2026-11-29",
+  "headline": "“The 4 Highest-Impact Things [You] Can Build With AI Right Now”",
+  "link": "https://drphilippahardman.substack.com/p/the-4-highest-impact-things-l-and",
+  "publication": "Dr Philippa Hardman",
+  "pub_date": "2026-11-19",
+  "category": "tech/ai: *feature",
+  "tags": [
+   "tech/AI: education"
+  ],
+  "quote": "“Not all “interaction” is created equal in learning experience design. A click, a drag or a spinning 3D model can keep a learner busy without helping them learn and perhaps even distracting them from substantive learning… So before building anything, we must ask: what does the research say are the most powerful ways to innovate the learner’s experience, for engagement and for outcomes? The answer depends and varies most on the goal. The table below maps learning goal types to AI builds, and provides a summary of where pedagogy and the technology meet, at the end of 2026.”"
+ },
+ {
+  "issue": "2026-11-29",
+  "headline": "AI Can Solve Humanities Challenges, Too, Apparently",
+  "link": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+  "publication": "Generative History",
+  "pub_date": "2026-11-24",
+  "category": "tech/ai: *feature",
+  "tags": [
+   "tech/AI: education"
+  ],
+  "quote": "“Because mathematics is deterministic, though, observers have wondered whether this same process of research and discovery will generalize to non-deterministic domains like history. In this blog post, I will present evidence that this is indeed starting to happen.”"
+ },
+ {
+  "issue": "2026-11-29",
+  "headline": "How Power Users Use AI In Instructional Design",
+  "link": "https://drphilippahardman.substack.com/p/how-i-ai-my-top-5-daily-ai-use-cases",
+  "publication": "Dr Philippa Hardman",
+  "pub_date": "2026-11-26",
+  "category": "tech/ai: education",
+  "tags": [
+   "tech/AI: education"
+  ],
+  "quote": "“What My Top Five AI Uses Have in Common… 1. Each one makes the work better, not just faster.”"
+ },
+ {
+  "issue": "2026-11-29",
+  "headline": "Teacher AI Use Plateaued This Last Year. Here Are Some Possible Reasons Why.",
+  "link": "https://www.edweek.org/technology/why-teacher-ai-use-has-plateaued-and-what-could-come-next/2026/11",
+  "publication": "EdWeek",
+  "pub_date": "2026-11-25",
+  "category": "tech/ai: education",
+  "tags": [
+   "tech/AI: education"
+  ],
+  "quote": ""
+ },
+ {
+  "issue": "2026-11-29",
+  "headline": "“A New Connection Calculus” - How Kids Navigate AI And Relationships",
+  "link": "https://drive.google.com/file/d/1i5Vtkq82ue0tcIejK8I7PTe4bY0VZtoV/view",
+  "publication": "The Rithm Project",
+  "pub_date": "2026-07-01",
+  "category": "tech/ai: social",
+  "tags": [
+   "tech/AI: social"
+  ],
+  "quote": ""
+ },
+ {
+  "issue": "2026-11-29",
+  "headline": "Fact-Checking Is Now A Heavily AI Endeavor",
+  "link": "https://mikecaulfield.substack.com/p/manual-fact-checking-is-over",
+  "publication": "Mike Caulfield",
+  "pub_date": "2026-11-23",
+  "category": "tech/ai: uses and applications",
+  "tags": [
+   "tech/AI: uses and applications",
+   "curriculum"
+  ],
+  "quote": ""
+ },
+ {
+  "issue": "2026-11-29",
+  "headline": "A Compendium Of Words You Should Know To Be Informed About AI",
+  "link": "https://www.nytimes.com/2026/11/18/science/ai-artificial-intelligence-terminology-glossary.html?unlocked_article_code=1.SlE.xLQR.JADZxOsYBD03&smid=url-share",
+  "publication": "New York Times",
+  "pub_date": "2026-11-18",
+  "category": "tech/ai: z-other",
+  "tags": [
+   "Tech/AI"
+  ],
+  "quote": ""
  }
 ]
