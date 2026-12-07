@@ -2,19 +2,19 @@
  "*feature": {
   "display": "Featured",
   "slug": "feature",
-  "count": 1134,
+  "count": 1136,
   "section": "main"
  },
  "admissions": {
   "display": "Admissions",
   "slug": "admissions",
-  "count": 205,
+  "count": 206,
   "section": "main"
  },
  "adolescence": {
   "display": "Adolescence",
   "slug": "adolescence",
-  "count": 344,
+  "count": 345,
   "section": "main"
  },
  "arts": {
@@ -26,7 +26,7 @@
  "assessment": {
   "display": "Assessment",
   "slug": "assessment",
-  "count": 303,
+  "count": 304,
   "section": "main"
  },
  "athena": {
@@ -50,7 +50,7 @@
  "character": {
   "display": "Character",
   "slug": "character",
-  "count": 701,
+  "count": 702,
   "section": "main"
  },
  "creativity": {
@@ -110,13 +110,13 @@
  "humanities": {
   "display": "Humanities",
   "slug": "humanities",
-  "count": 1042,
+  "count": 1046,
   "section": "main"
  },
  "international": {
   "display": "International",
   "slug": "international",
-  "count": 39,
+  "count": 40,
   "section": "main"
  },
  "language": {
@@ -152,7 +152,7 @@
  "pedagogy": {
   "display": "Pedagogy",
   "slug": "pedagogy",
-  "count": 936,
+  "count": 937,
   "section": "main"
  },
  "productivity": {
@@ -164,7 +164,7 @@
  "reading/writing": {
   "display": "Reading/Writing",
   "slug": "reading-writing",
-  "count": 847,
+  "count": 849,
   "section": "main"
  },
  "safety": {
@@ -176,13 +176,13 @@
  "social media": {
   "display": "Social Media",
   "slug": "social-media",
-  "count": 192,
+  "count": 193,
   "section": "main"
  },
  "stem": {
   "display": "STEM",
   "slug": "stem",
-  "count": 753,
+  "count": 755,
   "section": "main"
  },
  "sustainability": {
@@ -206,19 +206,19 @@
  "tech/ai: *feature": {
   "display": "Tech/AI: Featured",
   "slug": "tech-ai-feature",
-  "count": 244,
+  "count": 246,
   "section": "ai"
  },
  "tech/ai: education": {
   "display": "Tech/AI: Education",
   "slug": "tech-ai-education",
-  "count": 660,
+  "count": 664,
   "section": "ai"
  },
  "tech/ai: ethics and risk": {
   "display": "Tech/AI: Ethics and Risk",
   "slug": "tech-ai-ethics-and-risk",
-  "count": 297,
+  "count": 299,
   "section": "ai"
  },
  "tech/ai: government and law": {
@@ -230,7 +230,7 @@
  "tech/ai: industry development": {
   "display": "Tech/AI: Industry Development",
   "slug": "tech-ai-industry-development",
-  "count": 305,
+  "count": 308,
   "section": "ai"
  },
  "tech/ai: social": {
@@ -242,7 +242,7 @@
  "tech/ai: uses and applications": {
   "display": "Tech/AI: Uses and Applications",
   "slug": "tech-ai-uses-and-applications",
-  "count": 283,
+  "count": 286,
   "section": "ai"
  },
  "tech/ai: z-other": {
@@ -254,7 +254,7 @@
  "visual design": {
   "display": "Visual Design",
   "slug": "visual-design",
-  "count": 80,
+  "count": 81,
   "section": "main"
  },
  "visualization": {
@@ -266,13 +266,13 @@
  "workplace": {
   "display": "Workplace",
   "slug": "workplace",
-  "count": 574,
+  "count": 577,
   "section": "main"
  },
  "z-other": {
   "display": "General",
   "slug": "z-other",
-  "count": 1410,
+  "count": 1411,
   "section": "main"
  }
 }
