@@ -76,6 +76,7 @@ HR_ROW = """                    <tr>
 LINK_RE = re.compile(r"\[([^\]]+)\]\((https?://[^)\s]+)\)")
 BOLD_RE = re.compile(r"\*\*([^*]+)\*\*")
 EM_RE = re.compile(r"(?<!\*)\*([^*\n]+)\*(?!\*)")
+UNDERLINE_RE = re.compile(r"\+\+([^+\n]+)\+\+")   # ++text++ = underline
 EVENT_RE = re.compile(r"^\*\*[A-Z][a-z]+ \d")   # "**November 18:** ..." in a PS events list
 
 
@@ -84,6 +85,7 @@ def inline(s):
     s = LINK_RE.sub(lambda m: f'<a style="{A}" href="{m.group(2)}">{m.group(1)}</a>', s)
     s = BOLD_RE.sub(r"<b>\1</b>", s)
     s = EM_RE.sub(r"<em>\1</em>", s)
+    s = UNDERLINE_RE.sub(r"<u>\1</u>", s)
     return s
 
 

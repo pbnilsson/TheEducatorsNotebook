@@ -24,12 +24,14 @@ TAGLINE = "A weekly collection of education-related news from around the web."
 LINK_RE = re.compile(r"\[([^\]]+)\]\((https?://[^)\s]+)\)")
 BOLD_RE = re.compile(r"\*\*([^*]+)\*\*")
 EM_RE = re.compile(r"(?<!\*)\*([^*\n]+)\*(?!\*)")
+UNDERLINE_RE = re.compile(r"\+\+([^+\n]+)\+\+")   # ++text++ = underline
 
 def md_inline(s):
     s = html.escape(s, quote=False)
     s = LINK_RE.sub(r'<a href="\2" target="_blank" rel="noopener">\1</a>', s)
     s = BOLD_RE.sub(r"<strong>\1</strong>", s)
     s = EM_RE.sub(r"<em>\1</em>", s)
+    s = UNDERLINE_RE.sub(r"<u>\1</u>", s)
     return s
 
 def md_block(md):
